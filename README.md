@@ -1,5 +1,3 @@
----
-
 # Gadget Entangle for Cascadeur / Blender (GECB)
 
 ✅ **Cascadeur 2026.3 supported** (2026-12-07)
